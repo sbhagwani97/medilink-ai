@@ -96,6 +96,15 @@ def login(request: schemas.LoginRequest, db: Session = Depends(get_db)):
 def get_users(db: Session = Depends(get_db)):
     return db.query(models.User).all()
 
+@app.get("/patients/search", response_model=List[schemas.User])
+def search_patients(query: str, db: Session = Depends(get_db)):
+    # Search for patients whose full_name or phone_number contains the query
+    results = db.query(models.User).filter(
+        models.User.user_type == "patient",
+        (models.User.full_name.contains(query) | models.User.phone_number.contains(query))
+    ).limit(10).all()
+    return results
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
