@@ -50,12 +50,6 @@ const features = [
     desc: 'Patients receive dosage instructions and AI-driven guidance in their local language, improving chronic medication adherence.'
   },
   {
-    icon: <Clock size={22} />,
-    color: 'feature-icon-blue',
-    title: 'Refill Intelligence',
-    desc: 'Predictive algorithms notify pharmacists and patients about upcoming chronic medication refills for continuous care.'
-  },
-  {
     icon: <Activity size={22} />,
     color: 'feature-icon-teal',
     title: 'Pharmacy Digitization',

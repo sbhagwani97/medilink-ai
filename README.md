@@ -64,9 +64,33 @@ A cloud-based pharmacy network platform where:
 | Centralized Medication History | Shared pharmacy records |
 | AI Drug Safety | Detect interactions and risks |
 | Multilingual Assistance | Local-language instructions |
-| Refill Intelligence | Predict medication continuation |
 | Pharmacy Digitization | Replace paper-based workflows |
 | Medication Adherence | Improve chronic care outcomes |
+| Inventory Tracking | Manage stock levels and low-stock alerts |
+
+---
+
+# 5. Project Phases
+
+## Phase 1: Foundation
+- User Registration & Authentication (Pharmacist & Patient)
+- Database Setup (SQLite)
+- Basic UI Framework & Theming
+
+## Phase 2: Patient Directory & Dashboard
+- Pharmacist Dashboard Structure
+- Patient Search & Profile Viewing
+
+## Phase 3: AI Drug Safety
+- RxNorm Integration for Medication Lookup
+- DeepSeek AI (Together API) for Interaction Detection
+- Dispense History Tracking
+
+## Phase 4: Pharmacy Management & Multilingual Support
+- Real-time Inventory Tracking & Low Stock Alerts
+- Automated Deductions on Dispense
+- Multilingual Patient Assistance (Upcoming)
+- AI Insights Dashboard (Upcoming)
 
 ---
 

@@ -4,3 +4,4 @@ sqlalchemy
 pydantic[email]
 python-multipart
 passlib[bcrypt]
+httpx
